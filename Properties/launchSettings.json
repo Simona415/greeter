@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "greeter": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
